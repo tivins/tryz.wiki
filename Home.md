@@ -1,4 +1,4 @@
-Welcome to the tryz wiki!
+# Welcome to the tryz wiki!
 
 1. Documentation
    1. Server
