@@ -42,3 +42,13 @@ shard-data/build.sh --client
   // #include <sys/sysctl.h>
   #include <linux/sysctl.h>
   ```
+
+build
+
+```sh
+git clone git@github.com:ryzom/ryzomcore.git
+cd ryzomcode
+rm CMakefile.cache
+mkdir cmake && cd cmake
+cmake ..
+```
