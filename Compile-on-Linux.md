@@ -8,8 +8,21 @@ apt install libxml2-dev libssl-dev liblzma-dev libboost-all-dev libcurlpp-dev li
     libavdevice-dev libswscale-dev libpostproc-dev liblua-dev libluabind-dev
 ```
 
-Compile
+### Compile
+
 ```sh
 cd docky
 shard-data/build.sh --client
 ```
+This will create the source in `shard-data/src/build-client-static`.
+
+NB: To rebuild all :
+
+```sh
+rm -rf shard-data/src/build-client-static
+shard-data/build.sh --client
+```
+
+### Fix versions conflicts
+
+* luabind::detail::push (‘push’ is not a member of ‘luabind::detail’)
