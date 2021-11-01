@@ -3,7 +3,9 @@
 
 Install packages 
 ```sh
-apt install libxml2-dev \
+apt install \
+    cmake build-essential \
+    libxml2-dev \
     libssl-dev liblzma-dev libboost-all-dev libcurlpp-dev \
     libgif-dev libjpeg-dev \
     libogg-dev libvorbis-dev libopenal-dev \
