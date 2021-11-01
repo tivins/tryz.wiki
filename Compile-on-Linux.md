@@ -48,7 +48,7 @@ build
 ```sh
 git clone git@github.com:ryzom/ryzomcore.git
 cd ryzomcode
-rm CMakefile.cache
+rm CMakeCache.txt
 mkdir cmake && cd cmake
 cmake ..
 ```
