@@ -15,38 +15,10 @@ apt install \
     liblua5.1-dev libluabind-dev
 ```
 
+### build
+
+```sh
 git clone --depth 1 git@github.com:ryzom/ryzomcore.git
-cd ryzomcore.git
-
-
-### Compile
-
-```sh
-cd docky
-shard-data/build.sh --client
-```
-This will create the source in `shard-data/src/build-client-static`.
-
-NB: To rebuild all :
-
-```sh
-rm -rf shard-data/src/build-client-static
-shard-data/build.sh --client
-```
-
-### Fix versions conflicts
-
-* `luabind::detail::push` (‘push’ is not a member of ‘luabind::detail’)
-* in `ryzom-core.git/code/nel/src/misc/system_info.cpp`
-  ```cpp
-  // #include <sys/sysctl.h>
-  #include <linux/sysctl.h>
-  ```
-
-build
-
-```sh
-git clone git@github.com:ryzom/ryzomcore.git
 cd ryzomcode
 rm CMakeCache.txt
 mkdir cmake && cd cmake
