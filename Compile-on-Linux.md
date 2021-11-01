@@ -9,7 +9,7 @@ apt install libxml2-dev \
     libogg-dev libvorbis-dev libopenal-dev \
     libmysqlclient-dev \
     libavcodec-dev libavformat-dev libavdevice-dev \
-    libswscale-dev libpostproc-dev liblua-dev  \
+    libswscale-dev libpostproc-dev \
     liblua5.1-dev libluabind-dev
 ```
 
