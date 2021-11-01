@@ -30,4 +30,9 @@ shard-data/build.sh --client
 
 ### Fix versions conflicts
 
-* luabind::detail::push (‘push’ is not a member of ‘luabind::detail’)
+* `luabind::detail::push` (‘push’ is not a member of ‘luabind::detail’)
+* in `ryzom-core.git/code/nel/src/misc/system_info.cpp`
+  ```cpp
+  // #include <sys/sysctl.h>
+  #include <linux/sysctl.h>
+  ```
