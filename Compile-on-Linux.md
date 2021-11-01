@@ -15,7 +15,7 @@ apt install \
     liblua5.1-dev libluabind-dev
 ```
 
-### build
+### Build Client
 
 ```sh
 git clone --depth 1 git@github.com:ryzom/ryzomcore.git
