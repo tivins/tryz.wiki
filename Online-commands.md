@@ -5,6 +5,12 @@ Here is the "default" client_commands_privileges.txt:
 <br>[[add client commands]]
 <br>See also : https://github.com/ryzom/ryzomcore/blob/core4/ryzom/server/src/entities_game_service/admin.cpp
 
+Target:
+
+* `/a` yourself
+* `/b` current target
+* `/c`
+
 Samples:
 
 ```sh
