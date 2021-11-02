@@ -1,6 +1,9 @@
-The Player should have ":DEV:" or according privilege in `nel.user` table.
+The User should have `":DEV:"` or according privilege in `nel.user` table.
 
-https://raw.githubusercontent.com/osgcc/ryzom/master/ryzom/server/data_shard/client_commands_privileges.txt
+Here is the "default" client_commands_privileges.txt: 
+<br>https://raw.githubusercontent.com/osgcc/ryzom/master/ryzom/server/data_shard/client_commands_privileges.txt
+<br>[[add client commands]]
+<br>See also : https://github.com/ryzom/ryzomcore/blob/core4/ryzom/server/src/entities_game_service/admin.cpp
 
 Samples:
 
